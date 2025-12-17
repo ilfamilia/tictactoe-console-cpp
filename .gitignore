@@ -1,0 +1,21 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# Build folders
+build/
+bin/
+
+# Visual Studio
+.vs/
+*.vcxproj*
+*.sln
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
